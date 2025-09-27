@@ -1,0 +1,5 @@
+{
+    "appService.preDeployTask": "publish-release",
+    "appService.deploySubpath": "bmi2021/bin/Release/net9.0/publish",
+    "appService.defaultWebAppToDeploy": "/subscriptions/2c8b6aa2-1d38-402a-83f5-69f6e1486524/resourceGroups/BMI_Calculator_App_Res_Group/providers/Microsoft.Web/sites/BMICalculatorApp"
+}
